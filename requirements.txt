@@ -1,0 +1,8 @@
+django
+djangorestframework
+djangorestframework-simplejwt
+psycopg2-binary
+django-filter
+drf-spectacular 
+drf-spectacular-sidecar
+django-cors-headers
